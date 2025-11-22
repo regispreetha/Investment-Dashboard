@@ -1,0 +1,38 @@
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.12.1
+
+# Security
+python-dotenv==1.0.0
+cryptography==41.0.7
+pyjwt==2.8.0
+passlib[bcrypt]==1.7.4
+
+# HTTP Requests
+httpx==0.25.2
+aiohttp==3.9.1
+
+# Brokerage APIs
+robin-stocks==3.0.7  # Robinhood
+pyetrade==1.3.1  # E*TRADE
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+python-dateutil==2.8.2
+
+# Background Tasks
+celery==5.3.4
+redis==5.0.1
+
+# WebSockets
+websockets==12.0
+
+# Utilities
+pydantic==2.5.2
+pydantic-settings==2.1.0
